@@ -1,0 +1,35 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-display: swap;
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 400;
+  src: url('./assets/fonts/rubik-v31-latin-regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 500;
+  src: url('./assets/fonts/rubik-v31-latin-500.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 600;
+  src: url('./assets/fonts/rubik-v31-latin-600.woff2') format('woff2');
+}
+
+body {
+  margin: 0;
+}
+
+.containers {
+  max-width: 1280px;
+  margin: 30px auto;
+  padding: 0px 20px;
+}
